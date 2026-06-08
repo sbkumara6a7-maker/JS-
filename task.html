@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Student Marks Calculator</h2>
+
+    <script>
+        let signal = "Yellow";
+
+        switch (signal) {
+            case "Red":
+                console.log("Stop Immediately");
+                break;
+
+            case "Yellow":
+                console.log("Slow down and prepare to stop");
+                break;
+
+            case "Green":
+                console.log("Go Safely");
+                break;
+
+            default:
+                console.log("Invalid Signal");
+
+        }
+        let trafficSignals = "red";
+        if (trafficSignals == "red") {
+            console.log("stop");
+        }
+        else if (trafficSignals == "yellow") {
+            console.log("slow down");
+
+        }
+        else if (trafficSignals == "green") {
+            console.log("Go safely");
+
+        }
+        else {
+            console.log("invalid signal");
+        }
+        let a = 5;
+        let b = 6;
+        console.log(0 && b);
+        let hasID = true;
+        let hasTicket = true;
+        let age = 0;
+        if (hasID && hasTicket && age >= 18) {
+            console.log("Entry allowed");
+
+
+        } else { console.log("Entry Denied"); }
+        //weekend
+        let isWeekend = true;
+        let isHoliday = false;
+        let hasLeaveApproved = false;
+
+        //OR
+
+        if (isWeekend || isHoliday || hasLeaveApproved) {
+            console.log("No Need to Work");
+        } else {
+            console.log("Go to Office");
+        }
+        // AND
+        if (isWeekend && isHoliday && hasLeaveApproved) {
+            console.log("No Need to Work");
+        } else {
+            console.log("Go to Office");
+        }
+        // & and ||
+        if ((isWeekend && isHoliday) || hasLeaveApproved) {
+            console.log("No Need to Work");
+        } else {
+            console.log("Go to Office");
+        }
+        //season
+        let month = "April";
+
+        switch (month) {
+            case "March":
+            case "April":
+            case "May":
+                console.log("Summer Season");
+                break;
+
+            case "June":
+            case "July":
+            case "August":
+            case "September":
+                console.log("Rainy Season");
+                break;
+
+            case "October":
+            case "November":
+            case "December":
+            case "January":
+            case "February":
+                console.log("Winter Season");
+                break;
+
+            default:
+                console.log("Invalid Month");
+        }
+        //month-date
+        let monthNumber = 6;
+
+        switch (monthNumber) {
+            case 1:
+                console.log("January");
+                break;
+
+            case 2:
+                console.log("February");
+                break;
+
+            case 3:
+                console.log("March");
+                break;
+
+            case 4:
+                console.log("April");
+                break;
+
+            case 5:
+                console.log("May");
+                break;
+
+            case 6:
+                console.log("June");
+                break;
+
+            case 7:
+                console.log("July");
+                break;
+
+            case 8:
+                console.log("August");
+                break;
+
+            case 9:
+                console.log("September");
+                break;
+
+            case 10:
+                console.log("October");
+                break;
+
+            case 11:
+                console.log("November");
+                break;
+
+            case 12:
+                console.log("December");
+                break;
+
+            default:
+                console.log("Invalid Month Number");
+        }
+
+    </script>
+
+</body>
+
+</html>
